@@ -4,8 +4,7 @@ LLM_MODEL = "phi3:mini"
 
 AVAILABLE_MODELS = [
     "phi3:mini",
-    "starcoder2:3b",
-    "codellama:latest",
+    "qwen2.5:3b",
 ]
 
 TOP_K = 5
