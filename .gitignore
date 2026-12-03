@@ -10,3 +10,5 @@ logs/
 # Local corpus repository and secrets
 corpus/.env
 corpus/.git/
+projects/
+*.bak

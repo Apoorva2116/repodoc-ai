@@ -1,0 +1,134 @@
+{
+  "generation": {
+    "phi3_v1": {
+      "label": "Phi-3 Mini + RAG (v1)",
+      "questions": 40,
+      "keyword_score": 0.878,
+      "abstention_strict": 0.9,
+      "abstention_lenient": 0.9,
+      "abstention_refusal_only": 0.6,
+      "false_refusal_strict": 0.2,
+      "false_refusal_lenient": 0.2,
+      "false_refusal_refusal_only": 0,
+      "latency_mean": 133.6,
+      "latency_sd": 78.0,
+      "latency_median": 111.2,
+      "hit_at_5": 0.867,
+      "source_score": 0.817
+    },
+    "phi3_no_rag": {
+      "label": "Phi-3 Mini, no RAG",
+      "questions": 40,
+      "keyword_score": 0.553,
+      "abstention_strict": 0,
+      "abstention_lenient": 1,
+      "abstention_refusal_only": 0,
+      "false_refusal_strict": 0,
+      "false_refusal_lenient": 0.367,
+      "false_refusal_refusal_only": 0,
+      "latency_mean": 34.8,
+      "latency_sd": 47.3,
+      "latency_median": 17.6
+    },
+    "qwen_v1": {
+      "label": "Qwen 2.5 3B + RAG (v1)",
+      "questions": 40,
+      "keyword_score": 0.158,
+      "abstention_strict": 1,
+      "abstention_lenient": 1,
+      "abstention_refusal_only": 1,
+      "false_refusal_strict": 0.8,
+      "false_refusal_lenient": 0.8,
+      "false_refusal_refusal_only": 0.8,
+      "latency_mean": 59.4,
+      "latency_sd": 24.2,
+      "latency_median": 52.6,
+      "hit_at_5": 0.867,
+      "source_score": 0.817
+    },
+    "phi3_v2": {
+      "label": "Phi-3 Mini + RAG (v2)",
+      "questions": 40,
+      "keyword_score": 0.722,
+      "abstention_strict": 0,
+      "abstention_lenient": 0,
+      "abstention_refusal_only": 0.9,
+      "false_refusal_strict": 0,
+      "false_refusal_lenient": 0,
+      "false_refusal_refusal_only": 0.033,
+      "latency_mean": 181.0,
+      "latency_sd": 100.6,
+      "latency_median": 180.3,
+      "hit_at_5": 0.933,
+      "source_score": 0.833
+    },
+    "qwen_v2": {
+      "label": "Qwen 2.5 3B + RAG (v2)",
+      "questions": 40,
+      "keyword_score": 0.647,
+      "abstention_strict": 0.9,
+      "abstention_lenient": 0.9,
+      "abstention_refusal_only": 1,
+      "false_refusal_strict": 0.1,
+      "false_refusal_lenient": 0.1,
+      "false_refusal_refusal_only": 0.2,
+      "latency_mean": 132.7,
+      "latency_sd": 66.7,
+      "latency_median": 132.8,
+      "hit_at_5": 0.933,
+      "source_score": 0.833
+    }
+  },
+  "retrieval": {
+    "semantic": {
+      "hit@1": 0.733,
+      "hit@3": 0.833,
+      "hit@5": 0.867,
+      "hit@10": 0.967,
+      "mrr@10": 0.794,
+      "p@5": 0.447,
+      "latency_ms_mean_of_runs": 69.2,
+      "latency_ms_sd_of_runs": 39.7,
+      "misses@5": [
+        12,
+        13,
+        20,
+        28
+      ]
+    },
+    "bm25": {
+      "hit@1": 0.467,
+      "hit@3": 0.6,
+      "hit@5": 0.733,
+      "hit@10": 0.833,
+      "mrr@10": 0.568,
+      "p@5": 0.273,
+      "latency_ms_mean_of_runs": 0.1,
+      "latency_ms_sd_of_runs": 0.0,
+      "misses@5": [
+        7,
+        9,
+        14,
+        18,
+        22,
+        23,
+        25,
+        28
+      ]
+    },
+    "hybrid": {
+      "hit@1": 0.6,
+      "hit@3": 0.8,
+      "hit@5": 0.933,
+      "hit@10": 0.967,
+      "mrr@10": 0.716,
+      "p@5": 0.413,
+      "latency_ms_mean_of_runs": 62.0,
+      "latency_ms_sd_of_runs": 5.5,
+      "misses@5": [
+        25,
+        28
+      ]
+    }
+  }
+}
