@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "question": "How is JWT authentication implemented?",
+    "model": "qwen2.5:3b",
+    "answer": "The JWT authentication implementation is defined in the file `realworld/api/core/auth.py`. The `generate_jwt` function creates a JWT payload with the issuer, user ID, and an expiration time (if `OVERRIDE_TOKEN_EXPIRATION` is \"TRUE\"). The `decode_jwt` function attempts to decode a JWT and returns a tuple indicating success or failure, along with the decoded payload or an error message. JWT creation and validation are handled using `jwt` and are configured through environment variables. JWTs are also cached using the `lru_cache` decorator.",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/tests/api/test_articles.py"
+    ],
+    "retrieval_seconds": 2.255,
+    "generation_seconds": 63.451,
+    "total_seconds": 65.706,
+    "keyword_score": 0.25,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 2,
+    "question": "What algorithm is used to sign JWT tokens?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/tests/api/test_profiles.py"
+    ],
+    "retrieval_seconds": 1.021,
+    "generation_seconds": 40.98,
+    "total_seconds": 42.001,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 3,
+    "question": "Where is the JWT secret key configured?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/tests/api/test_articles.py"
+    ],
+    "retrieval_seconds": 0.988,
+    "generation_seconds": 38.853,
+    "total_seconds": 39.841,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 4,
+    "question": "How are expired JWT tokens handled?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py"
+    ],
+    "retrieval_seconds": 1.076,
+    "generation_seconds": 45.46,
+    "total_seconds": 46.536,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 5,
+    "question": "How is the database connection configured?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/db.py",
+      "corpus/realworld/api/core/db.py",
+      "corpus/tests/conftest.py",
+      "corpus/realworld/api/routes/v1/users/handler.py",
+      "corpus/alembic/env.py"
+    ],
+    "retrieval_seconds": 1.011,
+    "generation_seconds": 48.348,
+    "total_seconds": 49.359,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 6,
+    "question": "What ORM is used by the application?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/users/models.py",
+      "corpus/alembic/env.py",
+      "corpus/realworld/api/core/db.py",
+      "corpus/realworld/app.py",
+      "corpus/realworld/api/routes/v1/users/handler.py"
+    ],
+    "retrieval_seconds": 0.864,
+    "generation_seconds": 50.548,
+    "total_seconds": 51.412,
+    "keyword_score": 0.0,
+    "source_score": 0.5,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 7,
+    "question": "What database models are defined in the application?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/models.py",
+      "corpus/realworld/api/routes/v1/users/handler.py",
+      "corpus/realworld/api/core/models.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/profiles/models.py"
+    ],
+    "retrieval_seconds": 0.83,
+    "generation_seconds": 32.545,
+    "total_seconds": 33.374,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 8,
+    "question": "How are article routes organized?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/handler.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py"
+    ],
+    "retrieval_seconds": 0.721,
+    "generation_seconds": 47.618,
+    "total_seconds": 48.339,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 9,
+    "question": "How are user registration and login handled?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/users/models.py",
+      "corpus/realworld/api/routes/v1/users/models.py",
+      "corpus/realworld/api/routes/v1/users/models.py",
+      "corpus/realworld/api/routes/v1/users/routes.py",
+      "corpus/realworld/api/routes/v1/users/handler.py"
+    ],
+    "retrieval_seconds": 0.728,
+    "generation_seconds": 33.594,
+    "total_seconds": 34.322,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 10,
+    "question": "How are user profiles implemented?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/profiles/routes.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/realworld/api/routes/v1/profiles/routes.py",
+      "corpus/realworld/api/routes/v1/profiles/handler.py",
+      "corpus/tests/api/test_profiles.py"
+    ],
+    "retrieval_seconds": 0.767,
+    "generation_seconds": 51.402,
+    "total_seconds": 52.169,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 11,
+    "question": "How are article models represented?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/handler.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/core/models.py"
+    ],
+    "retrieval_seconds": 0.795,
+    "generation_seconds": 32.295,
+    "total_seconds": 33.09,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 12,
+    "question": "How does article pagination work?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/scripts/Conduit.postman_collection.json",
+      "corpus/scripts/Conduit.postman_collection.json"
+    ],
+    "retrieval_seconds": 3.743,
+    "generation_seconds": 98.256,
+    "total_seconds": 101.998,
+    "keyword_score": 0.0,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 13,
+    "question": "How are article tags handled?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py"
+    ],
+    "retrieval_seconds": 0.706,
+    "generation_seconds": 44.042,
+    "total_seconds": 44.748,
+    "keyword_score": 0.0,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 14,
+    "question": "How does the application validate authentication tokens?",
+    "model": "qwen2.5:3b",
+    "answer": "The application validates authentication tokens through the `validate_token` function in the `auth.py` file, located at [SOURCE 1]. This function uses a wrapper to ensure that the `authenticate_user` function in the `users.py` file, found at [SOURCE 2], is only called when a valid token is provided. The `validate_token` function checks if a token is provided in the request, decodes it using `_decode_jwt` and if the token is valid, it calls the `authenticate_user` function. If the token is invalid, it returns an error with a 401 status code. If the token is valid, it executes the provided function, likely `authenticate_user`, and returns a response with the user details.",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/routes/v1/users/routes.py",
+      "corpus/tests/api/test_users.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/realworld/api/core/auth.py"
+    ],
+    "retrieval_seconds": 0.741,
+    "generation_seconds": 65.94,
+    "total_seconds": 66.681,
+    "keyword_score": 0.5,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 15,
+    "question": "What happens when an invalid JWT is provided?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/realworld/api/core/auth.py",
+      "corpus/tests/api/test_articles.py"
+    ],
+    "retrieval_seconds": 0.763,
+    "generation_seconds": 36.975,
+    "total_seconds": 37.738,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 16,
+    "question": "How is the Flask application initialized?",
+    "model": "qwen2.5:3b",
+    "answer": "The Flask application is initialized by the function `create_app` defined in the `app.py` file. This function creates a Flask object, registers blueprints, and registers error handlers. The initialization is done as follows:\n\n- `create_app()` is defined to return a Flask object.\n- `_register_error_handlers(app)` is a function that registers error handlers for the Flask app.\n- `app = create_app()` creates and initializes the Flask app.",
+    "retrieved_sources": [
+      "corpus/realworld/app.py",
+      "corpus/realworld/app.py",
+      "corpus/realworld/api/routes/v1/users/routes.py",
+      "corpus/README.md",
+      "corpus/realworld/app.py"
+    ],
+    "retrieval_seconds": 0.985,
+    "generation_seconds": 68.239,
+    "total_seconds": 69.225,
+    "keyword_score": 1.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 17,
+    "question": "How are database migrations configured?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/alembic/env.py",
+      "corpus/alembic/env.py",
+      "corpus/alembic.ini",
+      "corpus/alembic/README",
+      "corpus/scripts/truncate-local-tables.sh"
+    ],
+    "retrieval_seconds": 0.743,
+    "generation_seconds": 62.913,
+    "total_seconds": 63.656,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 18,
+    "question": "How is the application containerized?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/docker-compose.yml",
+      "corpus/Dockerfile",
+      "corpus/README.md",
+      "corpus/realworld/app.py",
+      "corpus/README.md"
+    ],
+    "retrieval_seconds": 0.735,
+    "generation_seconds": 97.31,
+    "total_seconds": 98.044,
+    "keyword_score": 0.0,
+    "source_score": 1.0,
+    "hit_at_5": 1,
+    "status": "completed"
+  },
+  {
+    "id": 19,
+    "question": "What services are defined in Docker Compose?",
+    "model": "qwen2.5:3b",
+    "answer": "Based on the provided evidence, the services defined in Docker Compose are:\n\n- realworld\n- postgres\n\nThese services are defined in the Docker Compose file (docker-compose.yml).",
+    "retrieved_sources": [
+      "corpus/docker-compose.yml",
+      "corpus/README.md",
+      "corpus/alembic/env.py",
+      "corpus/realworld/api/core/db.py",
+      "corpus/alembic/env.py"
+    ],
+    "retrieval_time_seconds": 0.69,
+    "generation_time_seconds": 72.635,
+    "total_time_seconds": 73.325,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 20,
+    "question": "What Python dependencies does the project use?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/Dockerfile",
+      "corpus/alembic.ini",
+      "corpus/alembic/env.py",
+      "corpus/alembic.ini",
+      "corpus/realworld/app.py"
+    ],
+    "retrieval_time_seconds": 0.778,
+    "generation_time_seconds": 65.695,
+    "total_time_seconds": 66.473,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 21,
+    "question": "How are API tests structured?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/scripts/Conduit.postman_collection.json",
+      "corpus/tests/api/test_articles.py",
+      "corpus/scripts/Conduit.postman_collection.json",
+      "corpus/tests/api/test_tags.py",
+      "corpus/scripts/Conduit.postman_collection.json"
+    ],
+    "retrieval_time_seconds": 0.709,
+    "generation_time_seconds": 140.89,
+    "total_time_seconds": 141.599,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 22,
+    "question": "How are article endpoints tested?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py"
+    ],
+    "retrieval_time_seconds": 0.744,
+    "generation_time_seconds": 43.748,
+    "total_time_seconds": 44.492,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 23,
+    "question": "How are profile endpoints tested?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/tests/api/test_profiles.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/scripts/Conduit.postman_collection.json"
+    ],
+    "retrieval_time_seconds": 0.771,
+    "generation_time_seconds": 63.788,
+    "total_time_seconds": 64.559,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 24,
+    "question": "How are user endpoints tested?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/tests/api/test_users.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/tests/api/test_profiles.py",
+      "corpus/tests/api/test_users.py",
+      "corpus/tests/api/test_users.py"
+    ],
+    "retrieval_time_seconds": 0.703,
+    "generation_time_seconds": 33.257,
+    "total_time_seconds": 33.961,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 25,
+    "question": "What API specification is provided by the repository?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/scripts/openapi.yml",
+      "corpus/scripts/openapi.yml",
+      "corpus/scripts/Conduit.postman_collection.json",
+      "corpus/Dockerfile",
+      "corpus/realworld/api/routes/v1/articles/models.py"
+    ],
+    "retrieval_time_seconds": 0.746,
+    "generation_time_seconds": 96.34,
+    "total_time_seconds": 97.086,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 26,
+    "question": "Is there a Postman collection for the API?",
+    "model": "qwen2.5:3b",
+    "answer": "SOURCES 1, 2 SUPPORT THE EXISTENCE OF A POSTMAN COLLECTION FOR THE API. REPOSITORY FILE: corpus/scripts/Conduit.postman_collection.json CONTAINS API ENDPOINTS FOR AUTHENTICATION.",
+    "retrieved_sources": [
+      "corpus/scripts/Conduit.postman_collection.json",
+      "corpus/realworld/api/routes/v1/users/models.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/tests/api/test_tags.py"
+    ],
+    "retrieval_time_seconds": 0.738,
+    "generation_time_seconds": 66.273,
+    "total_time_seconds": 67.011,
+    "keyword_score": 0.0,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 27,
+    "question": "How can the local database tables be truncated?",
+    "model": "qwen2.5:3b",
+    "answer": "The local database tables can be truncated by executing the script at the path:\nFile: corpus/scripts/truncate-local-tables.sh\n\nThis script lists the tables it intends to truncate by setting the variable TABLES to an array of table names. It then iterates over this array to run a TRUNCATE SQL command on each table, with the CASCADE option to delete rows as well, and the RESTART IDENTITY option to reset auto-increment values.",
+    "retrieved_sources": [
+      "corpus/scripts/truncate-local-tables.sh",
+      "corpus/alembic/versions/aaddef142d08_.py",
+      "corpus/realworld/api/routes/v1/articles/handler.py",
+      "corpus/alembic/versions/aaddef142d08_.py",
+      "corpus/realworld/api/routes/v1/users/handler.py"
+    ],
+    "retrieval_time_seconds": 0.843,
+    "generation_time_seconds": 52.237,
+    "total_time_seconds": 53.08,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 28,
+    "question": "How can the API tests be executed?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/tests/api/test_tags.py",
+      "corpus/scripts/Conduit.postman_collection.json",
+      "corpus/tests/conftest.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_users.py"
+    ],
+    "retrieval_time_seconds": 0.756,
+    "generation_time_seconds": 53.189,
+    "total_time_seconds": 53.946,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 29,
+    "question": "What HTTP methods are used by the article API?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py"
+    ],
+    "retrieval_time_seconds": 0.809,
+    "generation_time_seconds": 37.948,
+    "total_time_seconds": 38.757,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 30,
+    "question": "How are passwords handled for users?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/users/handler.py",
+      "corpus/realworld/api/routes/v1/users/routes.py",
+      "corpus/realworld/api/routes/v1/users/handler.py",
+      "corpus/realworld/api/routes/v1/users/handler.py",
+      "corpus/scripts/openapi.yml"
+    ],
+    "retrieval_time_seconds": 1.846,
+    "generation_time_seconds": 49.995,
+    "total_time_seconds": 51.841,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 31,
+    "question": "Does the repository use Redis for caching?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/Dockerfile",
+      "corpus/alembic.ini",
+      "corpus/alembic.ini",
+      "corpus/alembic/env.py",
+      "corpus/realworld/api/core/auth.py"
+    ],
+    "retrieval_time_seconds": 0.783,
+    "generation_time_seconds": 71.994,
+    "total_time_seconds": 72.777,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 32,
+    "question": "Does the application use MongoDB?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/README.md",
+      "corpus/Dockerfile",
+      "corpus/README.md",
+      "corpus/alembic/env.py",
+      "corpus/docker-compose.yml"
+    ],
+    "retrieval_time_seconds": 0.759,
+    "generation_time_seconds": 85.146,
+    "total_time_seconds": 85.905,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 33,
+    "question": "Does the repository implement Kubernetes deployment manifests?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/Dockerfile",
+      "corpus/alembic/env.py",
+      "corpus/alembic/env.py",
+      "corpus/README.md",
+      "corpus/docker-compose.yml"
+    ],
+    "retrieval_time_seconds": 0.747,
+    "generation_time_seconds": 70.448,
+    "total_time_seconds": 71.195,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 34,
+    "question": "Does the application use AWS Lambda?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/README.md",
+      "corpus/alembic/env.py",
+      "corpus/README.md",
+      "corpus/alembic/env.py",
+      "corpus/realworld/api/core/auth.py"
+    ],
+    "retrieval_time_seconds": 0.747,
+    "generation_time_seconds": 71.002,
+    "total_time_seconds": 71.75,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 35,
+    "question": "What machine learning model is used for article recommendations?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/routes.py",
+      "corpus/realworld/api/core/models.py"
+    ],
+    "retrieval_time_seconds": 1.052,
+    "generation_time_seconds": 40.818,
+    "total_time_seconds": 41.87,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 36,
+    "question": "What React components implement the frontend?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/articles/models.py",
+      "corpus/realworld/api/routes/v1/users/models.py"
+    ],
+    "retrieval_time_seconds": 0.993,
+    "generation_time_seconds": 23.259,
+    "total_time_seconds": 24.252,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 37,
+    "question": "What Kubernetes service exposes the application?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/docker-compose.yml",
+      "corpus/tests/conftest.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py",
+      "corpus/tests/api/test_articles.py"
+    ],
+    "retrieval_time_seconds": 1.033,
+    "generation_time_seconds": 42.548,
+    "total_time_seconds": 43.581,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 38,
+    "question": "Which AWS S3 bucket stores uploaded profile images?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/realworld/api/routes/v1/profiles/models.py",
+      "corpus/realworld/api/routes/v1/articles/handler.py",
+      "corpus/realworld/api/routes/v1/profiles/routes.py",
+      "corpus/realworld/api/routes/v1/profiles/handler.py",
+      "corpus/realworld/api/core/models.py"
+    ],
+    "retrieval_time_seconds": 0.702,
+    "generation_time_seconds": 37.969,
+    "total_time_seconds": 38.671,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 39,
+    "question": "What React state management library is used?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/tests/api/test_profiles.py",
+      "corpus/realworld/api/routes/v1/users/models.py",
+      "corpus/Dockerfile",
+      "corpus/alembic.ini",
+      "corpus/README.md"
+    ],
+    "retrieval_time_seconds": 0.741,
+    "generation_time_seconds": 56.9,
+    "total_time_seconds": 57.641,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  },
+  {
+    "id": 40,
+    "question": "What OpenAI model does the application use in production?",
+    "model": "qwen2.5:3b",
+    "answer": "INSUFFICIENT EVIDENCE",
+    "retrieved_sources": [
+      "corpus/scripts/openapi.yml",
+      "corpus/README.md",
+      "corpus/docker-compose.yml",
+      "corpus/README.md",
+      "corpus/realworld/app.py"
+    ],
+    "retrieval_time_seconds": 0.739,
+    "generation_time_seconds": 104.235,
+    "total_time_seconds": 104.974,
+    "keyword_score": 0.2,
+    "source_score": 0.0,
+    "hit_at_5": 0,
+    "status": "completed"
+  }
+]

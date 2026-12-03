@@ -305,6 +305,12 @@ def is_refusal(answer):
     return str(answer or "").strip().strip(".").upper() == "INSUFFICIENT EVIDENCE"
 
 
+def is_unclear(answer):
+    """An answer with no real content, e.g. only "[1]" or a lone file name."""
+    import re
+    return len(re.findall(r"[A-Za-z]{2,}", str(answer or ""))) < 3
+
+
 def unique_sources(chunks):
     return list(dict.fromkeys(c.get("source", "unknown") for c in chunks if isinstance(c, dict)))
 
@@ -503,6 +509,7 @@ if page == "Ask":
         chunks = result.get("chunks", []) or []
         sources = unique_sources(chunks)
         refused = is_refusal(answer)
+        unclear = not refused and is_unclear(answer)
         r_sec = result.get("retrieval_seconds", 0) or 0
         g_sec = result.get("generation_seconds", 0) or 0
 
@@ -511,7 +518,8 @@ if page == "Ask":
         with main_col:
             with st.container(key="card_answer"):
                 pill = ('<span class="pill warn">● Abstained</span>' if refused
-                        else '<span class="pill ok">● Grounded answer</span>')
+                        else '<span class="pill warn">● Unclear answer</span>' if unclear
+                        else '<span class="pill ok">● Answer from evidence</span>')
                 st.markdown(
                     f'<div class="answer-head"><div class="answer-title">✨ Answer</div>{pill}</div>'
                     f'<div class="question-echo">Q: {esc(result.get("question", ""))}</div>',
@@ -524,6 +532,16 @@ if page == "Ask":
                         <p>RepoDoc searched the code, but the retrieved chunks do not support an answer,
                         so it declined instead of guessing. Check the files it searched, or rephrase the
                         question with a specific function, file or setting name.</p></div>
+                        """,
+                        unsafe_allow_html=True,
+                    )
+                elif unclear:
+                    st.markdown(
+                        f"""
+                        <div class="abstain"><b>⚠️ The model did not give a usable answer</b>
+                        <p>It replied only with <code>{esc(answer.strip()[:80])}</code>. Small models sometimes do
+                        this when the retrieved code is only loosely related. Try asking again, rephrase the
+                        question, or switch to the other model in the sidebar.</p></div>
                         """,
                         unsafe_allow_html=True,
                     )
@@ -542,7 +560,7 @@ if page == "Ask":
                         <div class="arrow">→</div>
                         <div class="step"><div class="step-n">2</div><div><b>Generate</b><span>{esc(result.get('model', selected_model))} · {g_sec:.1f}s</span></div></div>
                         <div class="arrow">→</div>
-                        <div class="step"><div class="step-n">3</div><div><b>{'Abstain' if refused else 'Answer'}</b><span>total {r_sec + g_sec:.1f}s</span></div></div>
+                        <div class="step"><div class="step-n">3</div><div><b>{'Abstain' if refused else 'Unclear' if unclear else 'Answer'}</b><span>total {r_sec + g_sec:.1f}s</span></div></div>
                     </div>
                     """,
                     unsafe_allow_html=True,

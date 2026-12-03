@@ -3,3 +3,4 @@ pandas
 chromadb
 ollama
 requests
+watchdog

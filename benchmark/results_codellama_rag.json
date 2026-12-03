@@ -1,0 +1,117 @@
+{
+  "model": "codellama:latest",
+  "complete": false,
+  "completed_questions": 6,
+  "total_questions": 40,
+  "metrics": null,
+  "results": [
+    {
+      "id": 1,
+      "question": "How is JWT authentication implemented?",
+      "type": "answerable",
+      "answer": "INSUFFICIENT EVIDENCE",
+      "retrieved_sources": [
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/tests/api/test_profiles.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/tests/api/test_articles.py"
+      ],
+      "keyword_score": 0.0,
+      "source_score": 1.0,
+      "hit_at_5": 1,
+      "unknown_detected": 1,
+      "latency_seconds": 226.249
+    },
+    {
+      "id": 2,
+      "question": "What algorithm is used to sign JWT tokens?",
+      "type": "answerable",
+      "answer": "INSUFFICIENT EVIDENCE",
+      "retrieved_sources": [
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/tests/api/test_profiles.py"
+      ],
+      "keyword_score": 0.0,
+      "source_score": 1.0,
+      "hit_at_5": 1,
+      "unknown_detected": 1,
+      "latency_seconds": 231.282
+    },
+    {
+      "id": 3,
+      "question": "Where is the JWT secret key configured?",
+      "type": "answerable",
+      "answer": "INSUFFICIENT EVIDENCE",
+      "retrieved_sources": [
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/tests/api/test_profiles.py",
+        "corpus/tests/api/test_articles.py"
+      ],
+      "keyword_score": 0.0,
+      "source_score": 1.0,
+      "hit_at_5": 1,
+      "unknown_detected": 1,
+      "latency_seconds": 134.098
+    },
+    {
+      "id": 4,
+      "question": "How are expired JWT tokens handled?",
+      "type": "answerable",
+      "answer": "INSUFFICIENT EVIDENCE",
+      "retrieved_sources": [
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py",
+        "corpus/realworld/api/core/auth.py"
+      ],
+      "keyword_score": 0.0,
+      "source_score": 1.0,
+      "hit_at_5": 1,
+      "unknown_detected": 1,
+      "latency_seconds": 181.822
+    },
+    {
+      "id": 5,
+      "question": "How is the database connection configured?",
+      "type": "answerable",
+      "answer": "INSUFFICIENT EVIDENCE",
+      "retrieved_sources": [
+        "corpus/realworld/api/core/db.py",
+        "corpus/realworld/api/core/db.py",
+        "corpus/tests/conftest.py",
+        "corpus/realworld/api/routes/v1/users/handler.py",
+        "corpus/alembic/env.py"
+      ],
+      "keyword_score": 0.0,
+      "source_score": 1.0,
+      "hit_at_5": 1,
+      "unknown_detected": 1,
+      "latency_seconds": 156.412
+    },
+    {
+      "id": 6,
+      "question": "What ORM is used by the application?",
+      "type": "answerable",
+      "answer": "INSUFFICIENT EVIDENCE",
+      "retrieved_sources": [
+        "corpus/realworld/api/routes/v1/users/models.py",
+        "corpus/alembic/env.py",
+        "corpus/realworld/api/core/db.py",
+        "corpus/realworld/app.py",
+        "corpus/realworld/api/routes/v1/users/handler.py"
+      ],
+      "keyword_score": 0.0,
+      "source_score": 0.5,
+      "hit_at_5": 1,
+      "unknown_detected": 1,
+      "latency_seconds": 189.481
+    }
+  ]
+}

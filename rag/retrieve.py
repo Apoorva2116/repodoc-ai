@@ -27,6 +27,30 @@ collection = client.get_collection(
 )
 
 
+# Incremental indexing (monitoring/watcher.py) writes to ChromaDB from another
+# process. Re-open the collection whenever the watcher reports an update, so a
+# long-running app never queries a stale index.
+from pathlib import Path as _Path
+_STATUS_FILE = _Path("logs/index_status.json")
+_state = {"mtime": None}
+
+
+def _current_collection():
+    global client, collection
+    try:
+        mtime = _STATUS_FILE.stat().st_mtime
+    except FileNotFoundError:
+        mtime = None
+    if mtime != _state["mtime"]:
+        if mtime is not None:
+            from chromadb.api.client import SharedSystemClient
+            SharedSystemClient.clear_system_cache()
+            client = chromadb.PersistentClient(path=DB_DIR)
+            collection = client.get_collection(name=COLLECTION_NAME)
+        _state["mtime"] = mtime
+    return collection
+
+
 # ============================================================
 # Retrieve relevant chunks
 # ============================================================
@@ -42,7 +66,7 @@ def retrieve(query, top_k=DEFAULT_TOP_K):
     query_embedding = response["embedding"]
 
     # Search ChromaDB
-    results = collection.query(
+    results = _current_collection().query(
         query_embeddings=[query_embedding],
         n_results=top_k
     )
@@ -58,6 +82,9 @@ def retrieve(query, top_k=DEFAULT_TOP_K):
         metadatas,
         distances
     ):
+
+        if document is None or metadata is None:
+            continue  # chunk removed by the incremental indexer
 
         retrieved.append(
             {

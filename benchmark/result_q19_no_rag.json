@@ -1,0 +1,14 @@
+{
+  "question_id": 19,
+  "question": "What services are defined in Docker Compose?",
+  "answer": "Docker Compose primarily defines the services for a Docker-based application using a YAML configuration file, typically called `docker-compose.yml`. While I don't have access to a specific repository, I can describe the general structure of services you would find in such a file:\n\n1. **Service Names and Images**: Each service is defined by a `services` section where you specify the name of the service (the alias used to refer to the container) and the Docker image to use (or create via a build context).\n\n2. **Environment Variables**: Services can define environment variables that are set within the container for the application to run properly.\n\n3. **Ports**: Each service will map host ports to container ports, allowing the service to accept traffic on specified ports.\n\n4. **Dependencies**: Services can declare dependencies on other services to orchestrate the startup order.\n\n5. **Command and Entry Point**: While not a service itself, a Docker Compose file can specify the command to run on container start-up and the entry point script.\n\n6. **Volumes**: Services can define volumes for persistent storage or shared data between services.\n\n7. **Secrets**: Docker Compose 3.x allows services to define secrets (like passwords) that are mounted only into the service that needs them, with security considerations.\n\n8. **Networking**: Services can specify the network they belong to, and if not specified, they will join the default `bridge` network.\n\n9. **Configurations**: Docker Compose allows passing configurations as environment variables, either directly in the `docker-compose.yml` file or through an external `.env` file.\n\n10. **Logging**: Services can be set up to output logs, which by default go to the Docker client.\n\n11. **Extra Options**: Additional options can be specified to control the behavior of services, such as restart policy or GPU support.\n\nRemember, the exact structure and details of the services defined in a specific `docker-compose.yml` would depend on the actual application requirements and configurations provided in that repository.",
+  "model": "phi3:mini",
+  "mode": "no_rag",
+  "latency_seconds": 111.135,
+  "retrieved_sources": [],
+  "keyword_score": null,
+  "source_score": null,
+  "hit_at_5": null,
+  "unknown_detected": null,
+  "generated_at": "2026-10-28T13:16:23.077282+00:00"
+}

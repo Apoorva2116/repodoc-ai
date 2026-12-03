@@ -1,0 +1,34 @@
+{
+  "benchmark_questions": 40,
+  "rag": {
+    "questions_found": 40,
+    "answerable_scored": 30,
+    "unanswerable_scored": 10,
+    "average_keyword_score": 0.8777777777777778,
+    "average_source_score": 0.8166666666666667,
+    "hit_at_5": 0.8666666666666667,
+    "unknown_detection_rate": 0.9,
+    "false_refusal_rate": 0.2,
+    "average_latency_seconds": 133.5688,
+    "latency_questions": 40
+  },
+  "no_rag": {
+    "questions_found": 40,
+    "answerable_scored": 30,
+    "unanswerable_scored": 10,
+    "average_keyword_score": 0.5527777777777777,
+    "average_source_score": null,
+    "hit_at_5": null,
+    "unknown_detection_rate": 0.0,
+    "false_refusal_rate": 0.03333333333333333,
+    "average_latency_seconds": 34.823875,
+    "latency_questions": 40
+  },
+  "notes": [
+    "Keyword score is keyword presence, not a full factual correctness score.",
+    "Source score and Hit@5 apply only to RAG because No-RAG does not retrieve sources.",
+    "Unknown detection uses the phrase indicators in benchmark/evaluate.py.",
+    "False refusal is estimated as the fraction of answerable questions whose answer contains an unknown indicator.",
+    "Latency averages include saved records with numeric latency values."
+  ]
+}
